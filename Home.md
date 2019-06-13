@@ -5,7 +5,7 @@ This software was written to facilitate importing and manipulating CT data in Ho
 
 Information included in this wiki will include:
 * Installation
-* * DICOM Nodes
-* * Segmentation and Path finding Nodes
-* * Shelf Tools
+    *  DICOM Nodes
+    *  Segmentation and Path finding Nodes
+    *  Shelf Tools
 * Use Cases
