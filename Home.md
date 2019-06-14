@@ -6,6 +6,7 @@ This software was written to facilitate importing and manipulating CT data in Ho
 Information included in this wiki will include:
 * [Introduction and Motivation](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Introduction-and-Motivation)
 * Installation
+    * Pre-Requisites
     * Base DICOM Nodes
     * Modules
     * Shelf Tools
