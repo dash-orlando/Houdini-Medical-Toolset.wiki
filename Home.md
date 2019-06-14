@@ -1,11 +1,12 @@
 # Houdini DICOM Data Processor
 _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 
-This software was written to facilitate importing and manipulating CT data in Houdini FX, via DICOM files.
+This software was written to facilitate importing and manipulating CT data in Houdini FX, via DICOM files. It can be used for segmentation, visualization, and much more using various modules developed at PD3D. 
 
 Information included in this wiki will include:
+* Introduction and Motivation
 * Installation
-    *  DICOM Nodes
-    *  Segmentation and Path finding Nodes
-    *  Shelf Tools
+    * Base DICOM Nodes
+    * Modules
+    * Shelf Tools
 * Use Cases
