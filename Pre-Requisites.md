@@ -1,5 +1,6 @@
 # Pre-requisites
-
+This section explains how to install the python libraries required to run the DICOM nodes.
+ 
 ## Houdini Requirments
 0.  Install the latest version of [Houdini](https://www.sidefx.com/download/)
     > **NOTE:** The **Houdini DICOM Toolset** was developed using **Houdini 17.5.299**
