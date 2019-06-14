@@ -4,7 +4,7 @@ _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 This software was written to facilitate importing and manipulating CT data in Houdini FX, via DICOM files. It can be used for segmentation, visualization, and much more using various modules developed at PD3D. 
 
 Information included in this wiki will include:
-* Introduction and Motivation
+* [Introduction and Motivation](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Introduction-and-Motivation)
 * Installation
     * Base DICOM Nodes
     * Modules
