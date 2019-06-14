@@ -9,5 +9,5 @@ Information included in this wiki will include:
     * [Pre-Requisites](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Pre-Requisites)
     * [Base DICOM Nodes](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Installing-DICOM-Nodes)
     * [Modules](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Module-Installation)
-    * Shelf Tools
+    * [Shelf Tools](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Shelf-Tool-Installation)
 * Use Cases
