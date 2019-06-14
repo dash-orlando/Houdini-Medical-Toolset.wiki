@@ -7,7 +7,7 @@ Information included in this wiki will include:
 * [Introduction and Motivation](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Introduction-and-Motivation)
 * [Installation](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Installation)
     * [Pre-Requisites](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Pre-Requisites)
-    * Base DICOM Nodes
+    * [Base DICOM Nodes](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Installing-DICOM-Nodes)
     * Modules
     * Shelf Tools
 * Use Cases
