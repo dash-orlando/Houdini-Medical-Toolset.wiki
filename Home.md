@@ -12,7 +12,7 @@ Information included in this wiki will include:
     * [Shelf Tools](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Shelf-Tool-Installation)
 * [Use Cases](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Use-Cases)
 * Documentation
-    * DICOM Import
+    * [DICOM Import](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Import)
     * DICOM Normalize / DICOM Denormalize
     * DICOM Padding
     * DICOM Range Segment
