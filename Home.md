@@ -19,4 +19,4 @@ Information included in this wiki will include:
     * [DICOM Resample](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Resample)
     * [DICOM Invert](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Invert)
     * [Shrinkwrap](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Shrinkwrap-Module)
-    * [Path Finding]()
+    * [Path Finding](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Path-Finder-Module)
