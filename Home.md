@@ -11,3 +11,12 @@ Information included in this wiki will include:
     * [Modules](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Module-Installation)
     * [Shelf Tools](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Shelf-Tool-Installation)
 * [Use Cases](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Use-Cases)
+* Documentation
+    * DICOM Import
+    * DICOM Normalize / DICOM Denormalize
+    * DICOM Padding
+    * DICOM Range Segment
+    * DICOM Resample
+    * DICOM Invert
+    * Shrinkwrap
+    * Path Finding
