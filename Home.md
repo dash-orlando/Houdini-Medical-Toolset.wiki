@@ -14,7 +14,7 @@ Information included in this wiki will include:
 * Documentation
     * [DICOM Import](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Import)
     * [DICOM Normalize / DICOM Denormalize](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Normalize-Denormalize)
-    * DICOM Padding
+    * [DICOM Padding](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Paddding)
     * DICOM Range Segment
     * DICOM Resample
     * DICOM Invert
