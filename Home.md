@@ -13,7 +13,7 @@ Information included in this wiki will include:
 * [Use Cases](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Use-Cases)
 * Documentation
     * [DICOM Import](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Import)
-    * DICOM Normalize / DICOM Denormalize
+    * [DICOM Normalize / DICOM Denormalize](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/DICOM-Normalize-Denormalize)
     * DICOM Padding
     * DICOM Range Segment
     * DICOM Resample
