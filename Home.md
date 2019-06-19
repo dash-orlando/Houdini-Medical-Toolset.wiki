@@ -1,5 +1,6 @@
 # Houdini Medical Toolset
-This repository consolidates several Houdini medical solutions developed by the PD3D team
+This repository consolidates several Houdini medical solutions developed by the PD3D team.
+Medical solutions revolve around the concepts of **patient-centered care** and **on-demand manufacturing**
 
 _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 
