@@ -1,3 +1,10 @@
+# Houdini Medical Toolset
+This repository consolidates several Houdini medical solutions developed by the PD3D team
+
+_Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
+
+---
+
 # Houdini DICOM Data Processor
 _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 
