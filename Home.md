@@ -7,3 +7,4 @@ _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 ---
 
 ## Case Studies
+* [Patient-specific Pediatric Laryngoscope](https://github.com/pd3d/Houdini-DICOM-Toolset/wiki/Use-Cases)
