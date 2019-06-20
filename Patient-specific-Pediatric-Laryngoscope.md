@@ -1,2 +1,1 @@
-# Creation of custom pediatric laryngiscopes
 This software has been successfully used to demonstrate the possibility of creating custom pediatric laryngiscopes. A paper on this subject was submitted to the Additive Manufacturing Meets Medicine 2019 Conference, copies will be provided when available.
