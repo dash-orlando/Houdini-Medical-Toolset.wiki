@@ -6,16 +6,7 @@ _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 
 ---
 
-## Tools and Features
-
-* **DICOM Reconstruction**
-
-
----
-
-# Houdini DICOM Data Processor
-_Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
-
+## DICOM Data Processor
 This software was written to facilitate importing and manipulating CT data in Houdini FX, via DICOM files. It can be used for segmentation, visualization, and much more using various modules developed at PD3D. 
 
 Information included in this wiki will include:
