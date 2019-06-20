@@ -8,7 +8,7 @@ _Robert (Tres) Sims, Fluvio Lobo Fenoglietto, James (Jim) Inziello, Jack Stubbs_
 
 ## Tools and Features
 
-### 1. DICOM Reconstruction
+### * DICOM Reconstruction
 
 
 ---
