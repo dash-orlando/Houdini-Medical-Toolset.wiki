@@ -4,7 +4,7 @@ Medical devices and surgical tools are designed to fit a large percentage of pat
 
 In partnership with Nemours Children’s Hospital, we are generating 3D reconstructions based of patient-specific MRI and CT images. Faculty and students reconstruct patient-specific data using software platforms such as 3D Slicer [4]. Accuracy of the 3D reconstructions will be validated by radiologists and radiology technician at Nemours Children’s Hospital.
 
-Reconstructions will form a [3D database of patient-specific anatomy](https://sketchfab.com/pd3dlab/collections/anatomy-database) that will be used for visualization, education, training, and future iterations of our process. With expertise in VR and AR, our team will create an interactive library for medical students, residents, and physicians. The [anatomy database](https://sketchfab.com/pd3dlab/collections/anatomy-database) could also be used for statistical shape analysis [5, 6], a field of research that would allow our process to predict the anatomy of the patient based on a database of models. Research extensions like shape analysis could eliminate the need to perform MRI or CT, further reducing costs for the patients.
+Reconstructions will form a [3D database of patient-specific anatomy](https://sketchfab.com/pd3dlab/collections/anatomy-database) that will be used for visualization, education, training, and future iterations of our process. With expertise in VR and AR, our team will create an interactive library for medical students, residents, and physicians. The anatomy database could also be used for statistical shape analysis [5, 6], a field of research that would allow our process to predict the anatomy of the patient based on a database of models. Research extensions like shape analysis could eliminate the need to perform MRI or CT, further reducing costs for the patients.
 
 ![Patient-Specific Reconstruction](https://github.com/pd3d/Houdini-Medical-Toolset/blob/master/media/fig_reconstruction.png)
 
@@ -21,6 +21,14 @@ The long-term implementation of our process, within or near an OR, will require 
 In collaboration with Stratasys, we will print patient-specific laryngoscopes with FDA-approved, biocompatible, and sterilizable plastics [3]. We will work with Stratasys to bring these materials to the CB3D or a faster, more novel technology. Last April, Stratasys unveiled a spun-off Evolve Additive Solutions. The company’s “STEP” technology is capable of manufacturing fifty-times (50X) faster than current 3D printers. The technology is expected to reduce costs per part closer to those of traditional manufacturing [12]. We will work with Stratasys to gain access to the technology, currently unavailable to the market, for a case study production run of patient-specific laryngoscopes.
 
 ---
+
+## Related Projects
+1. [Anatomy Database](https://sketchfab.com/pd3dlab/collections/anatomy-database)
+
+
+---
+
+## References
 
 [1] M. Weiss and T. Engelhardt, “Proposal for the management of the unexpected difficult pediatric airway,” Pediatric Anesthesia, no. 20, pp. 454-464, 2010.
 
