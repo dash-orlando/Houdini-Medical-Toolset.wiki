@@ -6,6 +6,8 @@ In partnership with Nemours Children’s Hospital, we are generating 3D reconstr
 
 Reconstructions will form a 3D database of patient-specific anatomy that will be used for visualization, education, training, and future iterations of our process. With expertise in VR and AR, our team will create an interactive library for medical students, residents, and physicians. The anatomy database could also be used for statistical shape analysis [5, 6], a field of research that would allow our process to predict the anatomy of the patient based on a database of models. Research extensions like shape analysis could eliminate the need to perform MRI or CT, further reducing costs for the patients.
 
+![Patient-Specific Reconstruction](https://github.com/pd3d/Houdini-Medical-Toolset/blob/master/media/fig_reconstruction.png)
+
 ---
 
 Combining expertise in 3D modeling, engineering design, and material science, we are developing software capable of designing and optimizing devices to fit patient-specific 3D reconstructions. Throughout this effort, and looking into the future, optimizing will consider dimensions, motion, and device-tissue interaction. The initial version of our process will focus on using dimensions and volume of the patient’s airway to modify and optimize the design of the laryngoscope. Current laryngoscopes feature interchangeable blades that vary in curvature and length, the latter correlated to the age and size of the patient. It is standard practice to bring several blades when difficult intubations are expected [2]. Laryngoscopes optimized to the patient’s airway will reduce intubation time and risks.
