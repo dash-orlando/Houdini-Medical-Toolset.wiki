@@ -30,30 +30,30 @@ In collaboration with Stratasys, we will print patient-specific laryngoscopes wi
 
 ## References
 
-[1] M. Weiss and T. Engelhardt, “Proposal for the management of the unexpected difficult pediatric airway,” Pediatric Anesthesia, no. 20, pp. 454-464, 2010.
+1. M. Weiss and T. Engelhardt, “Proposal for the management of the unexpected difficult pediatric airway,” Pediatric Anesthesia, no. 20, pp. 454-464, 2010.
 
-[2] R. W. M. Walker and J. Ellwood, “The Management of difficult intubation in children,” Pediatric Anesthesia, no. 19, pp. 77-87, 2009.
+1. R. W. M. Walker and J. Ellwood, “The Management of difficult intubation in children,” Pediatric Anesthesia, no. 19, pp. 77-87, 2009.
 
-[3] Stratasys, “ABS-M30i,” Stratasys, [Online]. Available: http://www.stratasys.com/materials/search/abs-m30i. [Accessed 22 August 2018].
+1. Stratasys, “ABS-M30i,” Stratasys, [Online]. Available: http://www.stratasys.com/materials/search/abs-m30i. [Accessed 22 August 2018].
 
-[4] A. Fedorov, R. Beichel, J. Kalpathy-Cramer, J. Finet, J.-C. Fillion-Robin, S. Pujol, C. Bauer, D. Jennings, F. Fenessy, M. Sonka, J. Buatti, S. Aylward, J. V. Miller, S. Pieper and R. Kikinis, “3D Slicer as an image computing platform for the Quantitative Imaging Network,” Magnetic Resonance Imaging, no. 30, pp. 1323-1341, 2012.
+1. A. Fedorov, R. Beichel, J. Kalpathy-Cramer, J. Finet, J.-C. Fillion-Robin, S. Pujol, C. Bauer, D. Jennings, F. Fenessy, M. Sonka, J. Buatti, S. Aylward, J. V. Miller, S. Pieper and R. Kikinis, “3D Slicer as an image computing platform for the Quantitative Imaging Network,” Magnetic Resonance Imaging, no. 30, pp. 1323-1341, 2012.
 
-[5] M. D. Harris, M. Datar, R. T. Whitaker, E. R. Jurrus, C. L. Peters and A. E. Anderson, “Statistical Shape Modeling of Cam Femoroacetabular Impingement,” Journal of Orthopaedic Research, vol. 30, pp. 1620-1626, 2013.
+1. M. D. Harris, M. Datar, R. T. Whitaker, E. R. Jurrus, C. L. Peters and A. E. Anderson, “Statistical Shape Modeling of Cam Femoroacetabular Impingement,” Journal of Orthopaedic Research, vol. 30, pp. 1620-1626, 2013.
 
-[6] K. B. Jones, M. Datar, S. Ravichandran, H. Jin, E. Jurrus, R. Whitaker and M. R. Capecchi, “Toward an Understanding of the Short Bone Phenotype Associated with Multiplet Osteochondromas,” Journal of Orthopaedic Research, no. 31, pp. 651-657, 2013.
+1. K. B. Jones, M. Datar, S. Ravichandran, H. Jin, E. Jurrus, R. Whitaker and M. R. Capecchi, “Toward an Understanding of the Short Bone Phenotype Associated with Multiplet Osteochondromas,” Journal of Orthopaedic Research, no. 31, pp. 651-657, 2013.
 
-[7] M. Carassiti, V. Biselli, S. Cecchini, R. Zanzonico, E. Schena, S. Silvestri and R. Cataldo, “Force and pressure distribution using Macintosh and GlideScope laryngoscopes in normal airway: an in vivo study,” Minerva Anestesiologica, vol. 79, no. 5, pp. 515-524, 2013.
+1. M. Carassiti, V. Biselli, S. Cecchini, R. Zanzonico, E. Schena, S. Silvestri and R. Cataldo, “Force and pressure distribution using Macintosh and GlideScope laryngoscopes in normal airway: an in vivo study,” Minerva Anestesiologica, vol. 79, no. 5, pp. 515-524, 2013.
 
-[8] F. L. Lobo Fenoglietto and J. Stubbs, “Method for the design and manufacture of composites having tunable physical properties”. United States of America Patent 15/895,478, 13 February 2018.
+1. F. L. Lobo Fenoglietto and J. Stubbs, “Method for the design and manufacture of composites having tunable physical properties”. United States of America Patent 15/895,478, 13 February 2018.
 
-[9] S. A. Maas, B. J. Ellis, G. A. Ateshian and J. A. Weiss, “FEBio: Finite Elements for Biomechanics,” Journal of Biomechanical Engineering, vol. 134, January 2012.
+1. S. A. Maas, B. J. Ellis, G. A. Ateshian and J. A. Weiss, “FEBio: Finite Elements for Biomechanics,” Journal of Biomechanical Engineering, vol. 134, January 2012.
 
-[10] M. K. Rausch, G. E. Karniadakis and J. D. Humphrey, “Modeling Soft Tissue Damage and Failure Using a Combined Particle/Continuum Approach,” Biomechanics and Modeling in Mechanobiology, vol. 16, no. 1, pp. 249-261, 2017.
+1. M. K. Rausch, G. E. Karniadakis and J. D. Humphrey, “Modeling Soft Tissue Damage and Failure Using a Combined Particle/Continuum Approach,” Biomechanics and Modeling in Mechanobiology, vol. 16, no. 1, pp. 249-261, 2017.
 
-[11] Stratasys, “Stratasys Demonstrates Innovative Multi-Cell Additive Manufacturing Platform Designed for Continuous Production,” Stratasys, 9 May 2017. [Online]. Available: http://investors.stratasys.com/news-releases/news-release-details/stratasys-demonstrates-innovative-multi-cell-additive. [Accessed 28 August 2018].
+1. Stratasys, “Stratasys Demonstrates Innovative Multi-Cell Additive Manufacturing Platform Designed for Continuous Production,” Stratasys, 9 May 2017. [Online]. Available: http://investors.stratasys.com/news-releases/news-release-details/stratasys-demonstrates-innovative-multi-cell-additive. [Accessed 28 August 2018].
 
-[12] Stratasys, “Stratasys Unveils Spin-off Evolve Additive Solutions to Focus on New “STEP” Technology,” Stratasys, 3 April 2018. [Online]. Available: http://investors.stratasys.com/news-releases/news-release-details/stratasys-unveils-spin-evolve-additive-solutions-focus-new-step. [Accessed 28 August 2018].
+1. Stratasys, “Stratasys Unveils Spin-off Evolve Additive Solutions to Focus on New “STEP” Technology,” Stratasys, 3 April 2018. [Online]. Available: http://investors.stratasys.com/news-releases/news-release-details/stratasys-unveils-spin-evolve-additive-solutions-focus-new-step. [Accessed 28 August 2018].
 
-[13] Stratasys, “Stratasys J750,” 2017. [Online]. Available: http://www.stratasys.com/3d-printers/production-series/stratasys-j750. [Accessed 25 May 2017].
+1. Stratasys, “Stratasys J750,” 2017. [Online]. Available: http://www.stratasys.com/3d-printers/production-series/stratasys-j750. [Accessed 25 May 2017].
 
-[14] J. S. Doherty, S. R. Froom and C. D. Gildersleve, “Pediatric laryngoscopes and intubation aids old and new,” Pediatric Anesthesia, no. 19, pp. 30-37, 2009.
+1. J. S. Doherty, S. R. Froom and C. D. Gildersleve, “Pediatric laryngoscopes and intubation aids old and new,” Pediatric Anesthesia, no. 19, pp. 30-37, 2009.
