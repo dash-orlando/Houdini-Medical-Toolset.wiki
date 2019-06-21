@@ -2,6 +2,8 @@ Medical devices and surgical tools are designed to fit a large percentage of pat
 
 ---
 
+# Reconstructions
+
 In partnership with Nemours Children’s Hospital, we are generating 3D reconstructions based of patient-specific MRI and CT images. Faculty and students reconstruct patient-specific data using software platforms such as 3D Slicer [4]. Accuracy of the 3D reconstructions will be validated by radiologists and radiology technician at Nemours Children’s Hospital.
 
 Reconstructions will form a [**3D database of patient-specific anatomy**](https://sketchfab.com/pd3dlab/collections/anatomy-database) that will be used for visualization, education, training, and future iterations of our process. With expertise in VR and AR, our team will create an interactive library for medical students, residents, and physicians. The anatomy database could also be used for statistical shape analysis [5, 6], a field of research that would allow our process to predict the anatomy of the patient based on a database of models. Research extensions like shape analysis could eliminate the need to perform MRI or CT, further reducing costs for the patients.
