@@ -27,6 +27,16 @@ In collaboration with Stratasys, we will print patient-specific laryngoscopes wi
 ## Related Projects
 1. [Anatomy Database](https://sketchfab.com/pd3dlab/collections/anatomy-database)
 
+---
+
+<div class="sketchfab-embed-wrapper"><iframe width="640" height="480" src="https://sketchfab.com/models/bc8831a85b954cdf8261cbcea2045e9d/embed" frameborder="0" allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+
+<p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;">
+    <a href="https://sketchfab.com/3d-models/kidney-disease-bc8831a85b954cdf8261cbcea2045e9d?utm_medium=embed&utm_source=website&utm_campaign=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">Kidney Disease</a>
+    by <a href="https://sketchfab.com/pd3dlab?utm_medium=embed&utm_source=website&utm_campaign=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">pd3dlab</a>
+    on <a href="https://sketchfab.com?utm_medium=embed&utm_source=website&utm_campaign=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a>
+</p>
+</div>
 
 ---
 
