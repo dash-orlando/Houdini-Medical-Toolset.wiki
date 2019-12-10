@@ -27,7 +27,7 @@ Install the **python libraries** associated with the **Houdini DICOM Toolset**
     > **IF** the terminals responds with; `'curl' is not recognized as an internal or external command, operable program or batch           > file.` **AND** pip does not run properly, please follow the instructions [here](https://stackoverflow.com/questions/28736666/curl-not-recognized-as-an-internal-or-external-command-operable-program-or-batc)
 4.  Install the following libraries: [[2](https://pydicom.github.io/pydicom/stable/getting_started.html)]
     ```
-    python -m pip install -U numpy
+    python -m pip install -U numpy==1.10.1
     python -m pip install -U pydicom
     ```
     > **NOTE:** Any additional libraries missing will result in a standard python **ImportError: No module named _____**
