@@ -10,12 +10,12 @@ This section explains how to install the python libraries required to run the DI
 
 ## Python Requirements
 Install the **python libraries** associated with the **Houdini DICOM Toolset**
-1.  Open the Windows **command propmt** as **administrator**
+1.  Open the Windows **command prompt** as **administrator**
 2.  Navigate to **Houdini's** python directory;
     ```
     cd C:\Program Files\Side Effects Software\Houdini 17.X.X\python27
     ```
-    > **NOTE:** Your version of **Houdini** may be diferrent, hence the "17.X.X"
+    > **NOTE:** Your version of **Houdini** may be different, hence the "17.X.X"
 3.  Install **pip**:
     Proper installation of **pip** requires bootstrap [[1](https://pip.pypa.io/en/stable/installing/)]
     ```
